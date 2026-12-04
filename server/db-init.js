@@ -151,6 +151,9 @@ async function initDB() {
   // Remove Azure service
   await db.query("DELETE FROM services WHERE id = 'azure'");
 
+  // Remove inbsi-service
+  await db.query("DELETE FROM services WHERE id = 'inbsi_service'");
+
   // Move Birth Registry to Business Functions (functionalities)
   await db.query("UPDATE services SET category = 'functionalities' WHERE id = 'birth_registry' AND category = 'integrations'");
 
