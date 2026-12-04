@@ -679,16 +679,6 @@
       "category": "services"
     },
     {
-      "id": "inbsi_service",
-      "name": "inbsi-service",
-      "icon": "activity",
-      "status": "Operational",
-      "responseTime": "NA",
-      "problemStatement": "",
-      "lastUpdated": "2026-05-05T00:00:00.000Z",
-      "category": "services"
-    },
-    {
       "id": "indvhohstatus_service",
       "name": "indvhohstatus-service",
       "icon": "home",
